@@ -14,7 +14,12 @@ Most of my work is in Python, on two sides: computer vision and machine learning
 
 ## CVisify
 
-<a href="https://ravitejhegde.github.io/cvisify/"><img src="assets/cvisify-studio.webp" alt="The CVisify studio: a resume with changed lines marked in green and the job match rising from 44% to 67%." width="100%"></a>
+<a href="https://ravitejhegde.github.io/cvisify/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/cvisify-studio-dark.webp">
+    <img src="assets/cvisify-studio-light.webp" alt="CVisify tailoring my own resume to a Machine Learning Engineer job: changed lines marked in green, the job match rising from 68% to 75% after I confirmed Docker." width="100%">
+  </picture>
+</a>
 
 **A web app that tailors a Word resume to one job description without breaking its layout.** You upload your `.docx`, paste the job,
 tap only the skills you really have, check every changed line, and download Word or PDF. I designed, built and run it on my own.
