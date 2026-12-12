@@ -31,7 +31,7 @@ tap only the skills you really have, check every changed line, and download Word
 - **An owner's dashboard.** Health checks, live traffic, users, payments and security in one private admin panel.
 - **More than 1,280 automated tests.**
 
-**[Open the live app](https://www.cvisify.com/)** &nbsp;|&nbsp; [Project page](https://ravitejhegde.github.io/cvisify/) &nbsp;|&nbsp; [Code](https://github.com/Ravitejhegde/ResumeOptimizer_version_2)
+**[Open the live app](https://www.cvisify.com/)** &nbsp;|&nbsp; [Project page](https://ravitejhegde.github.io/cvisify/) &nbsp;|&nbsp; Code: private for now, shared on request
 
 ## Other projects
 
